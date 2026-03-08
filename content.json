@@ -1,0 +1,72 @@
+{
+  "business_name": "DGL Air Conditioning and Heating, Inc.",
+  "phone": "714-279-9480",
+  "email": null,
+  "address": "1235 W. Collins Ave., Orange, CA 92867",
+  "hours": "Monday–Friday 8:00 AM – 5:00 PM; Emergency service available",
+  "founded": "1990",
+  "license": "C20 LIC #622345",
+  "tagline": "There is more to life than worrying about your HVAC... LET US DO THAT FOR YOU!",
+  "founder_quote": "We look forward to making you and your family more comfortable in your home.",
+  "founder": "Gene Loflin, CEO and Founder",
+  "services": [
+    "AC repair and replacement",
+    "Heat pump service and repair",
+    "Heating/furnace repair and service",
+    "Ductless AC service",
+    "Indoor air quality testing",
+    "Air purification",
+    "Dehumidification",
+    "HVAC maintenance",
+    "AC maintenance",
+    "HVAC zoning",
+    "Filter sales"
+  ],
+  "programs": [
+    "Energy Savings Agreement",
+    "Financing available",
+    "100% satisfaction guarantee",
+    "Free consultations"
+  ],
+  "certifications": ["Licensed", "Bonded", "Insured", "C20 License #622345"],
+  "payment": "Accepts most major credit cards",
+  "service_area": [
+    "Anaheim", "Brea", "Buena Park", "Costa Mesa", "Fountain Valley",
+    "Fullerton", "Garden Grove", "Irvine", "Placentia", "Santa Ana",
+    "Stanton", "Tustin", "Tustin Foothills", "Westminster", "Yorba Linda"
+  ],
+  "testimonials": [],
+  "team_members": [
+    {"name": "Gene Loflin", "title": "CEO and Founder"}
+  ],
+  "social_links": {
+    "facebook": "https://www.facebook.com/DGLAirConditioning/"
+  },
+  "brand_colors": {
+    "primary": "#005dab",
+    "secondary": "#fc7415",
+    "accent": "#007ac3"
+  },
+  "images_downloaded": [
+    "assets/images/hero_bg.webp",
+    "assets/images/logo.webp",
+    "assets/images/img_583486.webp",
+    "assets/images/img_583487.webp",
+    "assets/images/img_583488.webp",
+    "assets/images/img_583489.webp",
+    "assets/images/img_583490.webp",
+    "assets/images/img_583491.webp",
+    "assets/images/img_583492.webp",
+    "assets/images/img_583493.webp",
+    "assets/images/img_583494.webp",
+    "assets/images/img_583495.webp",
+    "assets/images/img_583496.webp",
+    "assets/images/img_583497.webp",
+    "assets/images/img_583498.webp",
+    "assets/images/img_583499.webp",
+    "assets/images/img_583500.webp",
+    "assets/images/img_621645.webp",
+    "assets/favicon.ico"
+  ],
+  "original_url": "https://www.dglair.com/"
+}

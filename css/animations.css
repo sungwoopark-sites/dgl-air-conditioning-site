@@ -1,0 +1,54 @@
+/* ========================================
+   DGL Air Conditioning — Animations
+   (deferred, non-render-blocking)
+   ======================================== */
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children */
+.services-grid .service-card:nth-child(1) { transition-delay: 0.05s; }
+.services-grid .service-card:nth-child(2) { transition-delay: 0.12s; }
+.services-grid .service-card:nth-child(3) { transition-delay: 0.19s; }
+.services-grid .service-card:nth-child(4) { transition-delay: 0.26s; }
+.services-grid .service-card:nth-child(5) { transition-delay: 0.33s; }
+.services-grid .service-card:nth-child(6) { transition-delay: 0.40s; }
+
+/* Hero entrance */
+.hero-badge { animation: fadeSlideDown 0.6s ease both; }
+.hero h1 { animation: fadeSlideUp 0.7s ease 0.1s both; }
+.hero-tagline { animation: fadeSlideUp 0.7s ease 0.2s both; }
+.hero-actions { animation: fadeSlideUp 0.7s ease 0.3s both; }
+.hero-trust { animation: fadeIn 0.8s ease 0.5s both; }
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Reduce motion override */
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .hero-badge, .hero h1, .hero-tagline,
+  .hero-actions, .hero-trust {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
